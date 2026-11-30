@@ -30,6 +30,7 @@ Builds on the `react` skill (component, hooks and accessibility rules live there
 ## Verification
 - `next build` must pass (it type-checks and catches server/client boundary errors that `dev` may not).
 - Run the project's tests (unit with Vitest/Jest + Testing Library, end-to-end with Playwright/Cypress if present).
+- Before saying a visual change is live, check what the running server serves (a headless screenshot or the computed style), not the source. `next dev` with Turbopack can keep serving old Tailwind v4 `@theme` token values after an edit while logging "Compiled": restart it, and if still stale delete `.next/dev` first. The dev server is often the user's own: stop only one you started, by its port.
 
 ## Failure modes
 - `"use client"` at the top of a page, shipping the whole tree to the browser.
