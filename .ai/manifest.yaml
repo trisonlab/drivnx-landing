@@ -16,6 +16,8 @@ skills:
   reason: core skill (always on)
 - name: brainstorm
   reason: core skill (always on)
+- name: ci-cd
+  reason: added by user
 - name: code-review
   reason: core skill (always on)
 - name: debugging
@@ -24,8 +26,14 @@ skills:
   reason: core skill (always on)
 - name: documentation
   reason: core skill (always on)
+- name: docx
+  reason: added by user
 - name: domain-modeling
   reason: core skill (always on)
+- name: finish-branch
+  reason: added by user
+- name: floorplan
+  reason: added by user
 - name: frontend-design
   reason: requested
 - name: frontend-testing
@@ -40,14 +48,24 @@ skills:
   reason: core skill (always on)
 - name: nextjs
   reason: requested
+- name: pdf
+  reason: added by user
 - name: performance
   reason: core skill (always on)
 - name: planning
   reason: core skill (always on)
+- name: pptx
+  reason: added by user
 - name: react
   reason: requested
+- name: refactoring
+  reason: added by user
 - name: requirements
   reason: core skill (always on)
+- name: research
+  reason: added by user
+- name: resolving-merge-conflicts
+  reason: added by user
 - name: retrospective
   reason: core skill (always on)
 - name: search-first
@@ -69,24 +87,6 @@ skills:
 - name: web-motion-3d
   reason: added by user
 - name: work-branch
-  reason: added by user
-- name: finish-branch
-  reason: added by user
-- name: resolving-merge-conflicts
-  reason: added by user
-- name: research
-  reason: added by user
-- name: refactoring
-  reason: added by user
-- name: ci-cd
-  reason: added by user
-- name: floorplan
-  reason: added by user
-- name: docx
-  reason: added by user
-- name: pdf
-  reason: added by user
-- name: pptx
   reason: added by user
 - name: xlsx
   reason: added by user
